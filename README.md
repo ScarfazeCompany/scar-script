@@ -26,7 +26,8 @@
         </a>
       </p>
       <blockquote>
-        <strong>Roadmap Update (v2.0.0):</strong> We have decided to introduce a major architectural &amp; language enhancement in <strong>v2.0.0</strong>, which will be announced very soon. Until then, regular incremental releases will continue smoothly from <strong>v1.0.x through v1.0.9</strong>.
+        <strong>Roadmap Update (v2.0.0):</strong> We are currently working on a major evolution for <strong>v2.0.0</strong> focused on execution speed, runtime security, and powerful new language features—full details will be announced soon. Until then, regular incremental updates will continue from <strong>v1.0.x through v1.0.9</strong>.<br><br>
+        <strong>Note on Website &amp; Docs:</strong> Because ScarScript is currently built and maintained independently by a solo founder-engineer, primary development focus is dedicated to core compiler and language engineering. Website content and documentation updates are temporarily delayed—thank you for your patience, full docs updates are coming soon!
       </blockquote>
     </td>
   </tr>
