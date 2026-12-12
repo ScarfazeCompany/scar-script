@@ -1,53 +1,58 @@
 <div align="center">
-  <img src="scar_script.png" alt="ScarScript Logo" width="160" />
+  <img src="https://scarscript.scarfaze.com/api/media/mxk5re7l-ef983fe813.png" alt="ScarScript Official Artwork" width="100%" />
+
+  <br /><br />
+
+  <img src="scar_script.png" alt="ScarScript Logo" width="110" />
   <h1>ScarScript</h1>
   <p>
     <strong>A High-Performance Native Compiled Programming Language with Express-Like Syntax — Built in Pakistan</strong>
   </p>
+
   <p>
     <a href="https://scarscript.scarfaze.com/">
-      <img src="https://img.shields.io/badge/Website-scarscript.scarfaze.com-0A66C2?style=flat-square" alt="Official website">
+      <img src="https://img.shields.io/badge/Website-scarscript.scarfaze.com-0A66C2?style=for-the-badge" alt="Official website">
     </a>
     <a href="https://scarscript.scarfaze.com/playground">
-      <img src="https://img.shields.io/badge/Playground-Wasm%20Beta-00ADD8?style=flat-square" alt="WebAssembly playground">
+      <img src="https://img.shields.io/badge/Playground-Wasm%20Beta-00ADD8?style=for-the-badge" alt="WebAssembly playground">
     </a>
     <a href="https://github.com/ScarfazeCompany/scar-script/actions">
-      <img src="https://img.shields.io/github/actions/workflow/status/ScarfazeCompany/scar-script/ci.yml?branch=main&style=flat-square" alt="CI status">
+      <img src="https://img.shields.io/github/actions/workflow/status/ScarfazeCompany/scar-script/ci.yml?branch=main&style=for-the-badge" alt="CI status">
     </a>
     <a href="https://github.com/ScarfazeCompany/scar-script/releases">
-      <img src="https://img.shields.io/github/v/release/ScarfazeCompany/scar-script?style=flat-square" alt="Latest release">
+      <img src="https://img.shields.io/github/v/release/ScarfazeCompany/scar-script?style=for-the-badge" alt="Latest release">
     </a>
     <a href="https://github.com/ScarfazeCompany/scar-script/blob/main/LICENSE">
-      <img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg?style=flat-square" alt="MIT or Apache-2.0 license">
+      <img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue?style=for-the-badge" alt="MIT or Apache-2.0 license">
     </a>
   </p>
 </div>
 
-> **📢 Major Architecture Announcement — The Road to v2.0.0 (Rust + LLVM)**
->
-> ScarScript is currently built and maintained solo by a 20-year-old founder-engineer from Pakistan. Right now, the compiler uses a **Go-based transpilation backend** (`v1.0.3`), which will continue receiving incremental features, bug fixes, and language refinements through **`v1.0.9`**.
->
-> Starting with **`v2.0.0`**, ScarScript will undergo a full ground-up compiler rewrite in **Rust + LLVM**—removing the Go dependency completely so ScarScript compiles directly to native machine code with zero intermediate language layer.
->
-> 👉 **Read the full engineering breakdown, milestones, and vision in [`ROADMAP_V2.md`](./ROADMAP_V2.md).**
->
-> *Note on Website & Docs: Because primary engineering focus is currently dedicated to core compiler development and the `v1.0.x` -> `v2.0.0` transition, website and documentation updates are temporarily delayed. Thank you for following along!*
+---
+
+### Architecture Announcement — The Road to v2.0.0 (Rust + LLVM)
+
+ScarScript is built and maintained independently by a 20-year-old solo founder-engineer from Pakistan.
+
+| Phase | Compiler Backend | Status & Focus |
+| :--- | :--- | :--- |
+| **`v1.0.3` (Current)** | **Go Transpiler** | Active release with static typing, `struct`s, `Option`/`Result`, modules, and LSP support. |
+| **`v1.0.4` – `v1.0.9`** | **Go Transpiler** | Incremental language completion (`match`, stdlib polish, conformance test suite). |
+| **`v2.0.0` (Next Major)** | **Rust + LLVM** | Ground-up native compiler rewrite—removing the Go dependency for direct machine-code generation. |
+
+> **Note on Website & Docs:** Primary engineering focus is currently dedicated to core compiler development and the `v1.0.x` to `v2.0.0` transition. Website content and documentation updates are temporarily delayed—thank you for your patience.
+
+---
 
 <p align="center">
-  <img src="https://scarscript.scarfaze.com/api/media/mw800shr-595fe8e70c.png" alt="ScarScript v1.0.3 release banner" width="100%">
+  <img src="https://scarscript.scarfaze.com/api/media/mw800shr-595fe8e70c.png" alt="ScarScript v1.0.3 release banner" width="100%" />
 </p>
 
 ---
 
-## Documentation
+### Explore ScarScript
 
-For complete language documentation, syntax references,
-built-in modules, compiler architecture, and CLI commands:
-
-**[Read ScarScript Documentation](./docs.md)**
-
-## Roadmap
-
-See the complete engineering roadmap:
-
-**[ScarScript v2.0.0 Roadmap](./ROADMAP.md)**
+| Resource | Description | Link |
+| :--- | :--- | :--- |
+| **Documentation** | Language syntax, built-in modules, compiler architecture, and CLI reference | **[Read Docs (`docs.md`)](./docs.md)** |
+| **Engineering Roadmap** | Full breakdown of the `v1.0.9` freeze and `v2.0.0` Rust + LLVM rewrite | **[View Roadmap (`ROADMAP.md`)](./ROADMAP.md)** |
