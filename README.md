@@ -1,7 +1,17 @@
 <div align="center">
-  <img src="https://scarscript.scarfaze.com/api/media/mxk5re7l-ef983fe813.png" alt="ScarScript Official Artwork" width="100%" />
+  <a href="./syntax.md">
+    <img src="https://scarscript.scarfaze.com/api/media/mxq61onj-0ef18ae9a9.png" alt="ScarScript Syntax Preview" width="100%" />
+  </a>
 
-  <br /><br />
+  <br />
+
+  <p>
+    <a href="./syntax.md">
+      <img src="https://img.shields.io/badge/Syntax%20Draft-syntax.md-16A34A?style=for-the-badge" alt="Explore New Syntax Draft">
+    </a>
+  </p>
+
+  <br />
 
   <img src="scar_script.png" alt="ScarScript Logo" width="110" />
   <h1>ScarScript</h1>
@@ -54,5 +64,6 @@ ScarScript is built and maintained independently by a 20-year-old solo founder-e
 
 | Resource | Description | Link |
 | :--- | :--- | :--- |
+| **New Syntax Draft** | Upcoming ScarScript v0.1.2 syntax design, rules, and examples | **[View Syntax (`syntax.md`)](./syntax.md)** |
 | **Documentation** | Language syntax, built-in modules, compiler architecture, and CLI reference | **[Read Docs (`docs.md`)](./docs.md)** |
 | **Engineering Roadmap** | Full breakdown of the `v1.0.9` freeze and `v2.0.0` Rust + LLVM rewrite | **[View Roadmap (`ROADMAP.md`)](./ROADMAP_V2.md)** |
