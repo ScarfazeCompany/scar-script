@@ -1,0 +1,12 @@
+mut inside = 0
+val samples = 10000000
+for i in 1..samples {
+    val rx = math.rand(0, 10000)
+    val ry = math.rand(0, 10000)
+    val x = rx / 10000.0
+    val y = ry / 10000.0
+    if (x * x) + (y * y) <= 1.0 {
+        inside = inside + 1
+    }
+}
+print("MonteCarloInside: {inside}")

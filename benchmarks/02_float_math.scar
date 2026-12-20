@@ -1,0 +1,6 @@
+mut acc = 1.0
+for i in 1..10000000 {
+    val x = math.sqrt(i + 1.0)
+    acc = acc + (x * 0.000001)
+}
+print("FloatAcc: {acc}")

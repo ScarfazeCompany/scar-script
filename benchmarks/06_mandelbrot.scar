@@ -1,0 +1,22 @@
+val width = 400
+val height = 400
+val max_iter = 50
+mut checksum = 0
+
+for py in 0..height {
+    val y0 = (py * 2.4 / height) - 1.2
+    for px in 0..width {
+        val x0 = (px * 3.5 / width) - 2.5
+        mut x = 0.0
+        mut y = 0.0
+        mut iter = 0
+        for (x * x + y * y <= 4.0) and (iter < max_iter) {
+            val xtemp = (x * x) - (y * y) + x0
+            y = (2.0 * x * y) + y0
+            x = xtemp
+            iter = iter + 1
+        }
+        checksum = checksum + iter
+    }
+}
+print("MandelbrotChecksum: {checksum}")

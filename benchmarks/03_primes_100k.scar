@@ -1,0 +1,16 @@
+mut count = 0
+for n in 2..100000 {
+    mut is_prime = true
+    mut d = 2
+    for d * d <= n {
+        if n % d == 0 {
+            is_prime = false
+            break
+        }
+        d = d + 1
+    }
+    if is_prime {
+        count = count + 1
+    }
+}
+print("Primes100k: {count}")

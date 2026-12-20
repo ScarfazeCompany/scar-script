@@ -1,0 +1,13 @@
+mut total_steps = 0
+for n in 1..1000000 {
+    mut current = n
+    for current > 1 {
+        if current % 2 == 0 {
+            current = current / 2
+        } else {
+            current = current * 3 + 1
+        }
+        total_steps = total_steps + 1
+    }
+}
+print("CollatzSteps: {total_steps}")

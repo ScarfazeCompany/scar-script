@@ -1,0 +1,5 @@
+mut sum = 0
+for i in 1..1000000000 {
+    sum = sum + 3
+}
+print("BillionSum: {sum}")
