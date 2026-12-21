@@ -54,7 +54,7 @@ The language is designed to provide:
 - Native executable generation.
 - Language Server Protocol (LSP) support.
 
-**Current Version:** `v1.0.3`
+**Current Version:** `v1.0.4`
 
 **Developed by:** Team Scarfaze
 

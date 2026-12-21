@@ -96,6 +96,16 @@ func TestSpecProgramTypeChecks(t *testing.T) {
 	checkOK(t, specProgram)
 }
 
+func TestExportedDeclIsChecked(t *testing.T) {
+	checkErr(t, `export func add(a: int, b: int) int {
+	return missing
+}
+`, "undefined variable")
+
+	checkErr(t, `export val x: int = "bad"
+`, "cannot use value")
+}
+
 func TestValidPrograms(t *testing.T) {
 	cases := []string{
 		"val x: int = 1 + 2 * 3\n",

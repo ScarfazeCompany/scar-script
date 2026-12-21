@@ -304,7 +304,10 @@ func (c *Checker) checkStmt(s ast.Stmt) {
 	case *ast.StructDecl:
 		// Structs are registered in phase 1; nothing to check here
 	case *ast.ExportDecl:
-		// The inner declaration was already checked; skip
+		// Phase 1 only registered exported symbols. Check the inner
+		// declaration fully here so exported functions and variables receive
+		// the same validation as non-exported declarations.
+		c.checkStmt(st.Decl)
 	case *ast.ImportStmt:
 		// Import resolution is handled by the driver; skip here
 	default:

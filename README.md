@@ -46,8 +46,8 @@ ScarScript is built and maintained independently by a 20-year-old solo founder-e
 
 | Phase | Compiler Backend | Status & Focus |
 | :--- | :--- | :--- |
-| **`v1.0.3` (Current)** | **Go Transpiler** | Active release with static typing, `struct`s, `Option`/`Result`, modules, and LSP support. |
-| **`v1.0.4` – `v1.0.9`** | **Go Transpiler** | Incremental language completion (`match`, stdlib polish, conformance test suite). |
+| **`v1.0.4` (Current)** | **Go Transpiler** | Active release with static typing, `struct`s, `Option`/`Result`, modules, and LSP support. |
+| **`v1.0.3` – `v1.0.9`** | **Go Transpiler** | Incremental language completion (`match`, stdlib polish, conformance test suite). |
 | **`v2.0.0` (Next Major)** | **Rust + LLVM** | Ground-up native compiler rewrite—removing the Go dependency for direct machine-code generation. |
 
 > **Note on Website & Docs:** Primary engineering focus is currently dedicated to core compiler development and the `v1.0.x` to `v2.0.0` transition. Website content and documentation updates are temporarily delayed—thank you for your patience.

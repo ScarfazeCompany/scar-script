@@ -67,6 +67,17 @@ func TestFloatLiterals(t *testing.T) {
 	}
 }
 
+func TestUnderscoreNumericLiterals(t *testing.T) {
+	toks := lexOK(t, "1_000 1_000.25_0")
+	expectTypes(t, toks, token.INT, token.FLOAT, token.EOF)
+	if toks[0].Lit != "1000" {
+		t.Errorf("int lit = %q, want 1000", toks[0].Lit)
+	}
+	if toks[1].Lit != "1000.250" {
+		t.Errorf("float lit = %q, want 1000.250", toks[1].Lit)
+	}
+}
+
 func TestRangeNotFloat(t *testing.T) {
 	toks := lexOK(t, "for i in 1..5 { }")
 	expectTypes(t, toks,
@@ -162,6 +173,10 @@ func TestLexErrors(t *testing.T) {
 		{`"a {}"`, "empty interpolation"},
 		{`@`, "unexpected character"},
 		{"123456789012345678901234567890", "out of range"},
+		{"1_", "invalid numeric literal"},
+		{"1__0", "invalid numeric literal"},
+		{"1._5", "invalid numeric literal"},
+		{"1.5_", "invalid numeric literal"},
 	}
 	for _, c := range cases {
 		_, err := Lex(c.src, "t.scar")

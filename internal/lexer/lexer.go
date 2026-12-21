@@ -125,8 +125,8 @@ func (l *Lexer) scanNumber() {
 	line, col := l.line, l.col
 	start := l.pos
 	hasUnderscore := false
-	// Scan digits, allowing underscore separators (e.g., 10_000_000)
-	// but stop before a dot to check for float later
+	// Scan digits and underscore separators (e.g., 10_000_000).
+	// Underscores are validated below instead of being silently stripped.
 	for l.pos < len(l.src) {
 		c := l.src[l.pos]
 		if c >= '0' && c <= '9' {
@@ -144,7 +144,8 @@ func (l *Lexer) scanNumber() {
 	isFloat := false
 	// Check if there's a float part: dot immediately followed by at least one digit
 	// (this avoids consuming the range operator '..')
-	if l.pos < len(l.src) && l.src[l.pos] == '.' && l.pos+1 < len(l.src) && l.src[l.pos+1] >= '0' && l.src[l.pos+1] <= '9' {
+	if l.pos < len(l.src) && l.src[l.pos] == '.' && l.pos+1 < len(l.src) &&
+		((l.src[l.pos+1] >= '0' && l.src[l.pos+1] <= '9') || l.src[l.pos+1] == '_') {
 		// Consume the dot and following digits, allowing underscore separators
 		floatStart := l.pos
 		l.advance() // consume '.'
@@ -176,15 +177,33 @@ func (l *Lexer) scanNumber() {
 			lit += floatLit // include the dot+digits in the literal
 		}
 	}
-	// Remove underscores for value parsing
+	// Underscores must separate digits; trailing or repeated separators
+	// are invalid rather than being accepted after silently trimming them.
+	validUnderscores := true
+	for i := 0; i < len(lit); i++ {
+		if lit[i] == '_' {
+			if i == 0 || i+1 >= len(lit) ||
+				!((lit[i-1] >= '0' && lit[i-1] <= '9') &&
+					(lit[i+1] >= '0' && lit[i+1] <= '9')) {
+				validUnderscores = false
+				break
+			}
+		}
+	}
+	if !validUnderscores {
+		l.fail("invalid numeric literal %s", lit)
+		return
+	}
+	// Remove underscores before parsing and storing the token so downstream
+	// parsers receive the same normalized literal they receive for plain numbers.
 	cleaned := strings.ReplaceAll(lit, "_", "")
 	if isFloat {
-		l.add(token.Token{Type: token.FLOAT, Lit: lit, Line: line, Col: col})
+		l.add(token.Token{Type: token.FLOAT, Lit: cleaned, Line: line, Col: col})
 	} else if _, err := strconv.ParseInt(cleaned, 10, 64); err != nil {
 		l.fail("integer literal %s out of range", lit)
 		return
 	} else {
-		l.add(token.Token{Type: token.INT, Lit: lit, Line: line, Col: col})
+		l.add(token.Token{Type: token.INT, Lit: cleaned, Line: line, Col: col})
 	}
 }
 

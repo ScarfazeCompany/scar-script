@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.4] - 2026-12-21
+
+### Fixed
+- **Numeric literal lexing**: Added strict underscore validation for integer and decimal literals. Invalid forms such as trailing underscores, repeated underscores, and underscores without adjacent digits are now rejected with clear lexer errors.
+- **Underscore normalization**: Integer and float literals with valid separators (for example `1_000` and `1_000.25_0`) are normalized before parsing.
+- **Exported declaration checking**: Exported functions and variables are now fully checked by the semantic checker instead of only having their signatures/symbols registered during phase 1.
+
+### Added
+- Regression tests covering invalid numeric literals and exported declarations.
+
 ## [1.0.3] - 2026-11-23
 
 ### Added
