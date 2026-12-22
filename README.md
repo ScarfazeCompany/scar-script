@@ -63,6 +63,26 @@ ScarScript is built and maintained independently by a 20-year-old solo founder-e
 
 ---
 
+<div align="center">
+  <h2>Support the ScarScript v2.0.0 Compiler Rewrite</h2>
+  <p><strong>Help us build a native compiler with Rust and LLVM.</strong></p>
+</div>
+
+ScarScript `v2.0.0` is a major, multi-stage engineering project. Funding and sponsorship will help dedicate the time and resources needed to take it from the current Go-based compiler to a production-ready native compiler.
+
+**What support will help make possible:**
+
+- **Stabilize the language (`v1.0.4`–`v1.0.9`):** complete core language features, improve the standard library and tooling, and establish a conformance test suite.
+- **Build the Rust compiler:** implement the lexer, parser, typed syntax tree, semantic analysis, and compiler diagnostics.
+- **Develop the LLVM backend:** generate native executables directly and add support for core language features.
+- **Test and prepare the release:** validate platform support, pass the language conformance tests, and deliver a stable `v2.0.0`.
+
+**Planned path:** stabilize and freeze the language → build the Rust compiler foundation → add LLVM code generation → implement and validate core features across platforms → release `v2.0.0`.
+
+Interested in funding or sponsoring this work? [Email hello@scarfaze.com](mailto:hello@scarfaze.com) to discuss the project and details.
+
+---
+
 ### Explore ScarScript
 
 | Resource | Description | Link |
@@ -71,3 +91,8 @@ ScarScript is built and maintained independently by a 20-year-old solo founder-e
 | **New Syntax Draft** | Upcoming ScarScript v0.1.2 syntax design, rules, and examples | **[View Syntax (`syntax.md`)](./syntax.md)** |
 | **Documentation** | Language syntax, built-in modules, compiler architecture, and CLI reference | **[Read Docs (`docs.md`)](./docs.md)** |
 | **Engineering Roadmap** | Full breakdown of the `v1.0.9` freeze and `v2.0.0` Rust + LLVM rewrite | **[View Roadmap (`ROADMAP.md`)](./ROADMAP_V2.md)** |
+
+
+
+
+
