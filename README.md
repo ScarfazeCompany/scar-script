@@ -26,6 +26,9 @@
     <a href="https://scarscript.scarfaze.com/playground">
       <img src="https://img.shields.io/badge/Playground-Wasm%20Beta-00ADD8?style=for-the-badge" alt="WebAssembly playground">
     </a>
+    <a href="https://marketplace.visualstudio.com/items?itemName=scarfaze.scarscript">
+      <img src="https://img.shields.io/badge/VS%20Code-Official%20Extension-007ACC?style=for-the-badge" alt="ScarScript official VS Code extension">
+    </a>
     <a href="https://github.com/ScarfazeCompany/scar-script/actions">
       <img src="https://img.shields.io/github/actions/workflow/status/ScarfazeCompany/scar-script/ci.yml?branch=main&style=for-the-badge" alt="CI status">
     </a>
@@ -37,6 +40,12 @@
     </a>
   </p>
 </div>
+
+---
+
+### Official VS Code Extension
+
+The official ScarScript extension is now available on the Visual Studio Marketplace. Install it directly from VS Code by searching for **ScarScript**, or [download it from the Marketplace](https://marketplace.visualstudio.com/items?itemName=scarfaze.scarscript).
 
 ---
 
@@ -54,16 +63,11 @@ ScarScript is built and maintained independently by a 20-year-old solo founder-e
 
 ---
 
-<p align="center">
-  <img src="https://scarscript.scarfaze.com/api/media/mw800shr-595fe8e70c.png" alt="ScarScript v1.0.3 release banner" width="100%" />
-</p>
-
----
-
 ### Explore ScarScript
 
 | Resource | Description | Link |
 | :--- | :--- | :--- |
+| **VS Code Extension** | Official ScarScript extension—install directly in VS Code | **[Get the Extension](https://marketplace.visualstudio.com/items?itemName=scarfaze.scarscript)** |
 | **New Syntax Draft** | Upcoming ScarScript v0.1.2 syntax design, rules, and examples | **[View Syntax (`syntax.md`)](./syntax.md)** |
 | **Documentation** | Language syntax, built-in modules, compiler architecture, and CLI reference | **[Read Docs (`docs.md`)](./docs.md)** |
 | **Engineering Roadmap** | Full breakdown of the `v1.0.9` freeze and `v2.0.0` Rust + LLVM rewrite | **[View Roadmap (`ROADMAP.md`)](./ROADMAP_V2.md)** |
